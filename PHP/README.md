@@ -2,5 +2,5 @@
 
 ## Fundamentos de PHP
 
-- [Sintaxis básica de PHP](PHP/Sintaxis-b%C3%A1sica.md)
-- [Variables en PHP](PHP/Variables.md)
+- [Sintaxis básica de PHP](Sintaxis-b%C3%A1sica.md)
+- [Variables en PHP](Variables.md)
