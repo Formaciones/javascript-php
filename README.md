@@ -1,4 +1,4 @@
-    # Formación en Programación de Páginas Web con JavaScript y PHP
+# Formación en Programación de Páginas Web con JavaScript y PHP
 
 ## Instalación de XAMPP en Windows
 
