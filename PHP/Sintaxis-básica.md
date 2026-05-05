@@ -26,6 +26,19 @@ const ACCESS_KEY = '123abc'; // constantes
 ```php
 // Imprime texto o valores simples
 echo 'Hola PHP';
+ 
+// Ejemplo: mostrar el contenido de una variable con echo
+$name = "Ana";
+$age = 30;
+
+echo "Nombre: " . $name . "\n"; // concatenación
+echo "Edad: $age\n"; // interpolación en comillas dobles
+
+// Sintaxis abreviada (short echo) dentro de HTML
+?>
+<p>Nombre: <?= $name ?></p>
+<p>Edad: <?= $age ?></p>
+<?php
 
 // Salida para depuración
 var_dump($some_var);
